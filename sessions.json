@@ -1,0 +1,21 @@
+{
+  "sessions": [
+    {
+      "id": "6793541910:6793541910",
+      "data": {
+        "cv": {
+          "step": "idle",
+          "name": "asd",
+          "profession": "asd",
+          "experience": "wsdxs",
+          "skills": "azxsa",
+          "education": "asdxsza",
+          "languages": "asxds",
+          "paid": false,
+          "paymentRequested": true
+        },
+        "cvMarkdown": "# asd\n**asd**\n\n## Professional Summary\nTez o‘rganuvchan, natijaga yo‘naltirilgan mutaxassis. azxsa sohasida tajribaga ega.\n\n## Ta'lim\nasdxsza\n\n## Ish Tajribasi\nwsdxs\n\n## Ko'nikmalar\n• azxsa\n\n## Tillar\nasxds"
+      }
+    }
+  ]
+}
