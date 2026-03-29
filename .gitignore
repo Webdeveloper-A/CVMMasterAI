@@ -1,0 +1,5 @@
+.env
+bot.db
+sessions.json
+node_modules/
+*.log
